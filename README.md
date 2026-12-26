@@ -1,1 +1,1 @@
-# knowyourDBMS
+knowyourDB is an interactive web application that helps users learn SQL and database concepts by executing queries, visualizing tables, joins and relationships in real time, exploring previous database states, and receiving AI-powered assistance. 
